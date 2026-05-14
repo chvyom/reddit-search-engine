@@ -1,0 +1,35 @@
+# ==========================================
+# 1. SECURITY & PRIVATE CREDENTIALS
+# ==========================================
+# Never upload your cloud passwords, API keys, or tokens to GitHub
+.env
+.env.local
+.env.secret
+
+# ==========================================
+# 2. RUNTIME GENERATED ARTIFACTS
+# ==========================================
+# Exclude your locally calculated AI vector index files 
+# They are large, binary files that can be regenerated from your script
+*.faiss
+*.index
+
+# ==========================================
+# 3. PYTHON SYSTEM CLUTTER
+# ==========================================
+# Ignore automated caching, byte-code, and virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# ==========================================
+# 4. OPERATING SYSTEM LEAKS
+# ==========================================
+# Prevent your laptop's folder system properties from uploading
+.DS_Store
+Thumbs.db
